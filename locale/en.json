@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prompt injection",
+    "description": "Manage multiple prompt-injection entries under Settings. Add custom text as a system-prompt section, a runtime-context snapshot, or a triggered reminder, and switch built-in time-context, model-change, and runtime-context injection on or off."
+  }
+}

@@ -1,0 +1,40 @@
+# Prompt injection for DeepSeek Harness.
+# entries 是整节点 volatile，保存走 settings 页整体替换。
+- insert:
+    - id: dsh-prompt-inject
+      name: 'dsh-prompt-inject'
+      config:
+        entries:
+          - id: builtin:time-context
+            kind: time-context
+            enabled: true
+            title: ''
+            content: ''
+            mode: section
+            trigger: every-step
+            intervalMinutes: 10
+            everyNSteps: 5
+            modelFilter: ''
+            keywordFilter: ''
+          - id: builtin:model-change
+            kind: model-change
+            enabled: true
+            title: ''
+            content: ''
+            mode: section
+            trigger: every-step
+            intervalMinutes: 10
+            everyNSteps: 5
+            modelFilter: ''
+            keywordFilter: ''
+          - id: builtin:runtime-context
+            kind: runtime-context
+            enabled: true
+            title: ''
+            content: ''
+            mode: section
+            trigger: every-step
+            intervalMinutes: 10
+            everyNSteps: 5
+            modelFilter: ''
+            keywordFilter: ''
