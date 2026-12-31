@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Manage multiple prompt-injection entries from Settings, including custom text (system-prompt section, runtime-context snapshot, or triggered reminder) and toggleable built-in injection entries.",
   "engines": {
-    "dsh": "^0.2.3-alpha.4"
+    "dsh": "^0.4.1-alpha.1"
   },
   "exports": {
     ".": "./index.js",
@@ -22,8 +22,8 @@
     "README.md"
   ],
   "peerDependencies": {
-    "@deepseek-ai/dsh-llm": "0.2.3-alpha.4",
-    "@deepseek-ai/schemastery": "~3.20.0-alpha.3"
+    "@deepseek-ai/dsh-llm": "^0.4.1-alpha.1",
+    "@deepseek-ai/schemastery": "^3.21.1-alpha.1"
   },
   "dsh": {
     "bundle": {
